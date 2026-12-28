@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7fb"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; font-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="./app.webmanifest"><link rel="apple-touch-icon" href="./icon.png"><link rel="icon" href="./icon.png"><title>문서함 · Munseu</title>  <script type="module" crossorigin src="./assets/index-qOs_6Uti.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Wc-GC2jl.css">
+</head>
+<body><header><button id="brand"><img src="./icon.png" width="34" height="34">Munseu</button><span class="spacer"></span><button id="help"><i data-lucide="circle-help"></i>사용 안내</button></header>
+<main id="home">
+<div class="row"><h1>내 문서함</h1><span class="spacer"></span><button id="create"><i data-lucide="plus"></i>새 문서</button></div>
+<section id="drop"><div><h2>어떤 문서를 열까요?</h2><p>한글 · Word · PDF · 텍스트 · 이미지</p><button class="primary" id="open"><i data-lucide="folder-open"></i>파일 열기</button><small>또는 여기에 파일을 놓으세요</small></div>
+<figure aria-hidden="true"><b>한글</b><b>PDF</b><b>W</b></figure></section>
+<div class="tools"><button id="convert"><i data-lucide="arrow-left-right"></i>문서 변환</button><button id="merge"><i data-lucide="files"></i>PDF 합치기</button><button id="split"><i data-lucide="scissors"></i>PDF 쪽 추출</button><button id="photos"><i data-lucide="images"></i>사진을 PDF로</button></div>
+<div class="row"><h2>보관한 문서</h2><span class="spacer"></span><input id="search" type="search" placeholder="이름 검색" aria-label="보관한 문서 검색"></div>
+<div id="list"></div><footer><i data-lucide="lock-keyhole"></i>문서는 이 기기 안에서만 처리됩니다.</footer>
+</main>
+<main id="desk" hidden>
+<div class="row"><button id="back" aria-label="문서함"><i data-lucide="arrow-left"></i></button><input id="title" aria-label="파일 이름"><button id="keep"><i data-lucide="bookmark"></i>보관</button><button class="primary" id="save">내보내기</button></div>
+<div class="row bar"><button id="view">미리보기</button><button id="edit">본문 편집</button><button id="replace">찾아 바꾸기</button><button id="rotate">90° 회전</button><button id="extract">쪽 추출</button></div>
+<p id="note"></p><div id="paging" class="row"><button id="prev" aria-label="이전 쪽">‹</button><span id="counter"></span><button id="next" aria-label="다음 쪽">›</button></div>
+<article id="page"></article><textarea hidden id="editor" aria-label="본문" placeholder="내용을 입력하세요"></textarea></main>
+<input type="file" hidden id="pick"><dialog id="modal"><div class="row"><h2 id="heading"></h2><span class="spacer"></span><button id="close" aria-label="닫기">×</button></div><div id="body"></div></dialog>
+<div role="status" id="status" hidden></div></body></html>

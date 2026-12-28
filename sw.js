@@ -1,0 +1,4 @@
+const id='munseu-b14d2a07e182'
+self.oninstall=e=>e.waitUntil(caches.open(id).then(c=>c.addAll(["./","./app.webmanifest","./icon.png","./index.html","./assets/dist-BjejsqgJ.js","./assets/docx-preview-DONDdQoa.js","./assets/index-qOs_6Uti.js","./assets/index-Wc-GC2jl.css","./assets/pdf-C4pDtcak.js","./assets/pdf.worker.min-Cr_QfRGn.mjs","./assets/rhwp-Dr-WQI2X.js","./assets/rhwp_bg-Cp_A95GD.wasm"])))
+self.onactivate=e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('munseu-')&&k!==id).map(k=>caches.delete(k)))))
+self.onfetch=e=>{if(e.request.url.startsWith(self.registration.scope))e.respondWith(caches.open(id).then(async c=>await c.match(e.request)||fetch(e.request)))}
